@@ -1,0 +1,43 @@
+# Snake Constants
+from tkinter.constants import HORIZONTAL
+
+SEGMENT_POSITIONS = [(0, 0), (-20, 0), (-40, 0)]
+SNAKE_SHAPE = "square"
+SNAKE_COLOR = "white"
+MOVE_DISTANCE = 20
+TURN_ANGLE = 90
+
+# Food Constants
+FOOD_SHAPE = "circle"
+FOOD_COLOR = "white"
+FOOD_STRETCH_LEN = 0.5
+FOOD_STRETCH_WID = 0.5
+FOOD_POSITION_SPEED = "fastest"
+FOOD_MIN_X = -280
+FOOD_MAX_X = 280
+FOOD_MIN_Y = -280
+FOOD_MAX_Y = 290
+
+# Screen Constants
+SCREEN_HEIGHT = 600
+SCREEN_WIDTH = 600
+SCREEN_BG_COLOR = "black"
+SCREEN_TITLE = "My Snake Game"
+SCREEN_TRACER = 0
+DIR_RIGHT = "Right"
+DIR_LEFT = "Left"
+DIR_UP = "Up"
+DIR_DOWN = "Down"
+ALLOWED_KEYS = [DIR_LEFT, DIR_RIGHT, DIR_UP, DIR_DOWN]
+DELAY = 0.2
+WALL_LIMIT = 290
+
+# Score card constants
+FONT_COLOR = "white"
+FONT_SIZE = 20
+SCORE_CARD_X = 0
+SCORE_CARD_Y = 280
+FONT_FAMILY = "Arial"
+FONT_TYPE = "normal"
+FONT_ALIGN_CENTER = "center"
+CENTER_SCREEN = (0, 0)
